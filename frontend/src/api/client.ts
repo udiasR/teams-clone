@@ -8,6 +8,9 @@ const api = axios.create({
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem("access_token");
   if (token) config.headers.Authorization = `Bearer ${token}`;
+  // Server messages follow the language picked in the UI (the backend calls Kazakh "kk").
+  const lang = localStorage.getItem("lang") || "en";
+  config.headers["Accept-Language"] = lang === "kz" ? "kk" : lang;
   return config;
 });
 

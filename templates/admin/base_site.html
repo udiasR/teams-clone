@@ -1,0 +1,27 @@
+{% extends "admin/base.html" %}
+{% load i18n %}
+
+{% block title %}{% if subtitle %}{{ subtitle }} | {% endif %}{{ title }} | {{ site_title|default:_('Django site admin') }}{% endblock %}
+
+{% block branding %}
+<div id="site-name"><a href="{% url 'admin:index' %}">{{ site_header|default:_('Django administration') }}</a></div>
+{% if user.is_anonymous %}
+  {% include "admin/color_theme_toggle.html" %}
+{% endif %}
+{% endblock %}
+
+{% block nav-global %}
+{% get_current_language as CURRENT %}
+{% get_available_languages as LANGS %}
+{% get_language_info_list for LANGS as languages %}
+<form action="{% url 'set_language' %}" method="post" style="margin:0 0 0 auto; padding:0 16px;">
+  {% csrf_token %}
+  <input name="next" type="hidden" value="{{ request.get_full_path }}">
+  <label for="admin-language" style="color:var(--header-link-color); margin-right:6px;">{% translate "Language" %}</label>
+  <select id="admin-language" name="language" onchange="this.form.submit()">
+    {% for lang in languages %}
+      <option value="{{ lang.code }}"{% if lang.code == CURRENT %} selected{% endif %}>{{ lang.name_local|capfirst }}</option>
+    {% endfor %}
+  </select>
+</form>
+{% endblock %}

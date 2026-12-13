@@ -1,3 +1,4 @@
+from django.db.models import Q
 # Python modules
 import logging
 
@@ -176,10 +177,11 @@ class TeamViewSet(ViewSet, TeamAccessMixin,LoggingMixin):
     @call_log_api
     def list(self, request: Request ) -> Response:
         """
-        GET api/teams/ — list all teams
+        GET api/teams/ — list the teams the user owns or belongs to
         """
 
-        conds = build_team_q(request)
+        user = request.user
+        conds = build_team_q(request) & (Q(owner=user) | Q(members=user))
 
         queryset = Team.objects.filter(conds).distinct().order_by('id')
 

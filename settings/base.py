@@ -128,7 +128,7 @@ ROOT_URLCONF = "settings.urls"
 TEMPLATES = [
     {
         "BACKEND": "django.template.backends.django.DjangoTemplates",
-        "DIRS": [],
+        "DIRS": [BASE_DIR / "templates"],
         "APP_DIRS": True,
         "OPTIONS": {
             "context_processors": [
@@ -171,6 +171,7 @@ USE_TZ = True
 LANGUAGES = (
     ('en', _('English')),
     ('ru', _('Russian')),
+    ('kk', _('Kazakh')),
 )
 
 # Указываем, где будут лежать файлы переводов

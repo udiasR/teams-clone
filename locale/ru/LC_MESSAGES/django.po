@@ -432,3 +432,17 @@ msgstr "Английский"
 #: settings/base.py:177
 msgid "Russian"
 msgstr "Русский"
+msgid "Kazakh"
+msgstr "Казахский"
+
+msgid "CorpoRoom administration"
+msgstr "Администрирование CorpoRoom"
+
+msgid "CorpoRoom admin"
+msgstr "Админ CorpoRoom"
+
+msgid "Manage teams, channels, messages and assignments"
+msgstr "Управление командами, каналами, сообщениями и заданиями"
+
+msgid "Language"
+msgstr "Язык"

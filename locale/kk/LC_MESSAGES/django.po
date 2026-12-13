@@ -1,0 +1,332 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: CorpoRoom\n"
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+msgid "Title"
+msgstr "Атауы"
+
+msgid "Points"
+msgstr "Ұпайлар"
+
+msgid "Assignment"
+msgstr "Тапсырма"
+
+msgid "Assignments"
+msgstr "Тапсырмалар"
+
+msgid "Upcoming"
+msgstr "Алдағы"
+
+msgid "Overdue"
+msgstr "Мерзімі өткен"
+
+msgid "Completed"
+msgstr "Орындалған"
+
+msgid "Completed Late"
+msgstr "Кешігіп орындалған"
+
+msgid "Assignment Submission"
+msgstr "Тапсырманы өткізу"
+
+msgid "Assignment Submissions"
+msgstr "Өткізілген тапсырмалар"
+
+msgid "Assignment not found."
+msgstr "Тапсырма табылмады."
+
+msgid "List of Assignments"
+msgstr "Тапсырмалар тізімі"
+
+msgid "Assignments by team ID"
+msgstr "Команда ID бойынша тапсырмалар"
+
+msgid "Invalid team ID"
+msgstr "Команда ID қате"
+
+msgid "Updated assignments"
+msgstr "Жаңартылған тапсырмалар"
+
+msgid "Created assignment"
+msgstr "Құрылған тапсырма"
+
+msgid "Assignment submitted successfully"
+msgstr "Тапсырма сәтті өткізілді"
+
+msgid "Submission not found"
+msgstr "Өткізілген жұмыс табылмады"
+
+msgid "Student graded successfully"
+msgstr "Баға сәтті қойылды"
+
+msgid "Channel name (e.g., 'general', 'random')"
+msgstr "Арна атауы (мысалы, 'general', 'random')"
+
+msgid "Channel description"
+msgstr "Арна сипаттамасы"
+
+msgid "Parent team"
+msgstr "Негізгі команда"
+
+msgid "IF True, only selected members can access this channel"
+msgstr "True болса, бұл арнаға тек таңдалған мүшелер кіре алады"
+
+msgid "Members with access (for private channels only)"
+msgstr "Қолжетімділігі бар мүшелер (тек жабық арналар үшін)"
+
+msgid "Channel"
+msgstr "Арна"
+
+msgid "Channels"
+msgstr "Арналар"
+
+msgid "Channel Membership"
+msgstr "Арнаға мүшелік"
+
+msgid "Channel Memberships"
+msgstr "Арналарға мүшелік"
+
+msgid "Channel '%(name)s' already exists in this team."
+msgstr "'%(name)s' арнасы бұл командада бар."
+
+msgid "You must be a team member to create channels"
+msgstr "Арна құру үшін команда мүшесі болуыңыз керек"
+
+msgid "Can only add members to private channels."
+msgstr "Мүшелерді тек жабық арналарға қосуға болады."
+
+msgid "User is already a member of this channel"
+msgstr "Пайдаланушы бұл арнаның мүшесі"
+
+msgid "User must be a team member to join this channel."
+msgstr "Бұл арнаға қосылу үшін пайдаланушы команда мүшесі болуы керек."
+
+msgid "Channel not found."
+msgstr "Арна табылмады."
+
+msgid "team_id query parameter is required."
+msgstr "team_id сұрау параметрі міндетті."
+
+msgid "team_id must be a valid integer."
+msgstr "team_id бүтін сан болуы керек."
+
+msgid "List of channels"
+msgstr "Арналар тізімі"
+
+msgid "Channel detail"
+msgstr "Арна мәліметтері"
+
+msgid "Channel created successfully"
+msgstr "Арна сәтті құрылды"
+
+msgid "Channel updated successfully"
+msgstr "Арна сәтті жаңартылды"
+
+msgid "Channel deleted successfully"
+msgstr "Арна сәтті жойылды"
+
+msgid "This endpoint is only for private channels."
+msgstr "Бұл эндпоинт тек жабық арналарға арналған."
+
+msgid "List of channel members"
+msgstr "Арна мүшелерінің тізімі"
+
+msgid "Member added successfully"
+msgstr "Мүше сәтті қосылды"
+
+msgid "user_id is required."
+msgstr "user_id міндетті."
+
+msgid "User is not a member of this channel."
+msgstr "Пайдаланушы бұл арнаның мүшесі емес."
+
+msgid "Member removed successfully"
+msgstr "Мүше сәтті шығарылды"
+
+msgid "content"
+msgstr "мазмұны"
+
+msgid "author"
+msgstr "авторы"
+
+msgid "channel"
+msgstr "арна"
+
+msgid "parent message"
+msgstr "негізгі хабарлама"
+
+msgid "created at"
+msgstr "құрылған күні"
+
+msgid "updated at"
+msgstr "жаңартылған күні"
+
+msgid "Message"
+msgstr "Хабарлама"
+
+msgid "Messages"
+msgstr "Хабарламалар"
+
+msgid "Authentication error"
+msgstr "Аутентификация қатесі"
+
+msgid "You have no access to this channel."
+msgstr "Бұл арнаға қолжетімділігіңіз жоқ."
+
+msgid "Parent message must be in the same channel."
+msgstr "Негізгі хабарлама сол арнада болуы керек."
+
+msgid "Authentication required."
+msgstr "Аутентификация қажет."
+
+msgid "Only the author can edit this message."
+msgstr "Бұл хабарламаны тек авторы өңдей алады."
+
+msgid "Message not found"
+msgstr "Хабарлама табылмады"
+
+msgid "List of messages"
+msgstr "Хабарламалар тізімі"
+
+msgid "Message detail"
+msgstr "Хабарлама мәліметтері"
+
+msgid "Message created successfully"
+msgstr "Хабарлама сәтті құрылды"
+
+msgid "Message updated successfully"
+msgstr "Хабарлама сәтті жаңартылды"
+
+msgid "Only the author can delete this message."
+msgstr "Бұл хабарламаны тек авторы жоя алады."
+
+msgid "Message deleted successfully"
+msgstr "Хабарлама сәтті жойылды"
+
+msgid "Team"
+msgstr "Команда"
+
+msgid "Teams"
+msgstr "Командалар"
+
+msgid "Admin"
+msgstr "Әкімші"
+
+msgid "Member"
+msgstr "Мүше"
+
+msgid "Team Membership"
+msgstr "Командаға мүшелік"
+
+msgid "Team Memberships"
+msgstr "Командаларға мүшелік"
+
+msgid "Team with this name already exists."
+msgstr "Бұл атаумен команда бар."
+
+msgid "User is already a member of this team."
+msgstr "Пайдаланушы бұл команданың мүшесі."
+
+msgid "Team not found."
+msgstr "Команда табылмады."
+
+msgid "List of teams"
+msgstr "Командалар тізімі"
+
+msgid "Team detail"
+msgstr "Команда мәліметтері"
+
+msgid "Team created successfully"
+msgstr "Команда сәтті құрылды"
+
+msgid "Team updated successfully"
+msgstr "Команда сәтті жаңартылды"
+
+msgid "Team deleted successfully"
+msgstr "Команда сәтті жойылды"
+
+msgid "Assignments by team_id"
+msgstr "team_id бойынша тапсырмалар"
+
+msgid "Assignment created successfully"
+msgstr "Тапсырма сәтті құрылды"
+
+msgid "List of members"
+msgstr "Мүшелер тізімі"
+
+msgid "user_id is required"
+msgstr "user_id міндетті"
+
+msgid "Member not found in this team"
+msgstr "Бұл командада мүше табылмады"
+
+msgid "Member deleted successfully"
+msgstr "Мүше сәтті жойылды"
+
+msgid "email address"
+msgstr "электрондық пошта"
+
+msgid "first name"
+msgstr "аты"
+
+msgid "last name"
+msgstr "тегі"
+
+msgid "active"
+msgstr "белсенді"
+
+msgid "staff status"
+msgstr "қызметкер мәртебесі"
+
+msgid "date joined"
+msgstr "тіркелген күні"
+
+msgid "last login"
+msgstr "соңғы кіру"
+
+msgid "User"
+msgstr "Пайдаланушы"
+
+msgid "Users"
+msgstr "Пайдаланушылар"
+
+msgid "Passwords do not match"
+msgstr "Құпиясөздер сәйкес келмейді"
+
+msgid "Invalid credentials or inactive account"
+msgstr "Тіркелгі деректері қате немесе аккаунт белсенді емес"
+
+msgid "User registered successfully"
+msgstr "Пайдаланушы сәтті тіркелді"
+
+msgid "Logout successful"
+msgstr "Сәтті шықтыңыз"
+
+msgid "Invalid token"
+msgstr "Токен қате"
+
+msgid "English"
+msgstr "Ағылшын"
+
+msgid "Russian"
+msgstr "Орыс"
+
+msgid "Kazakh"
+msgstr "Қазақ"
+
+msgid "CorpoRoom administration"
+msgstr "CorpoRoom әкімшілігі"
+
+msgid "CorpoRoom admin"
+msgstr "CorpoRoom әкімшісі"
+
+msgid "Manage teams, channels, messages and assignments"
+msgstr "Командаларды, арналарды, хабарламалар мен тапсырмаларды басқару"
+
+msgid "Language"
+msgstr "Тіл"

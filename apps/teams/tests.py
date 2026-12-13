@@ -88,13 +88,23 @@ class TeamTestBase(APITestCase):
 
 class TeamListTests(TeamTestBase):
 
-    def test_list_returns_all_teams_for_authenticated_user(self):
-        """Any authenticated user can see all teams."""
-        self.client.force_authenticate(self.owner)
+    def test_list_returns_only_own_teams(self):
+        """Users see the teams they own or belong to, not other teams."""
+        self.client.force_authenticate(self.member)
         response = self.client.get(self.list_url())
 
         self.assertEqual(response.status_code, status.HTTP_200_OK)
-        self.assertGreaterEqual(response.data["count"], 2)
+        names = [t["name"] for t in response.data["data"]]
+        self.assertEqual(names, ["Team Alpha"])
+
+    def test_list_includes_owned_teams(self):
+        """An owner sees their team even without a membership row."""
+        TeamMembership.objects.filter(team=self.team_b, user=self.other).delete()
+        self.client.force_authenticate(self.other)
+        response = self.client.get(self.list_url())
+
+        names = [t["name"] for t in response.data["data"]]
+        self.assertEqual(names, ["Team Beta"])
 
     def test_list_filter_by_name(self):
         """?name= filters teams by name (case-insensitive contains)."""

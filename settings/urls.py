@@ -5,10 +5,17 @@ from django.conf import settings
 from django.conf.urls.static import static
 from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView, SpectacularRedocView
 
+from django.utils.translation import gettext_lazy as _
+
 from apps.utils.search import GlobalSearchView
+
+admin.site.site_header = _("CorpoRoom administration")
+admin.site.site_title = _("CorpoRoom admin")
+admin.site.index_title = _("Manage teams, channels, messages and assignments")
 
 urlpatterns = [
     path("admin/", admin.site.urls),
+    path("i18n/", include("django.conf.urls.i18n")),  # set_language for the admin switcher
 
     # API schema & docs — must be before generic api/ includes
     path("api/schema/", SpectacularAPIView.as_view(), name="schema"),

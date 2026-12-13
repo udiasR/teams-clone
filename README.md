@@ -21,7 +21,7 @@ It is built as a containerized, multi-service system: an ASGI web server for bot
 | API docs | OpenAPI 3 via `drf-spectacular` (Swagger UI + ReDoc) |
 | Filtering | `django-filter`, DRF Search/Ordering filters, custom `Q`-object builders |
 | Security | `django-ratelimit` on auth endpoints, object-level permission classes |
-| i18n | Django translations (English / Russian) |
+| i18n | Django translations (English / Russian / Kazakh), admin language switcher |
 | Testing | pytest + pytest-django, coverage, flake8 |
 | Containers | Docker (multi-stage build), Docker Compose |
 
@@ -238,9 +238,20 @@ docker compose up --build
 Migrations and `collectstatic` run automatically on startup.
 
 ```bash
-docker compose exec web python manage.py createsuperuser
-docker compose exec web python manage.py seed_users   # user20@gmail.com … user29@gmail.com, password123
+docker compose exec web python manage.py seed_demo
 ```
+
+`seed_demo` fills the database with a ready-made demo (safe to run again). Every account's password is `demo12345`:
+
+| Account | Role |
+|---|---|
+| `admin@demo.com` | Superuser: full admin panel |
+| `moderator@demo.com` | Staff in the **Moderators** group: teams, channels, messages and assignments, but no access to users |
+| `john@demo.com` | Owner of *Physics club* (public and private channels, two assignments) |
+| `aruzhan@demo.com`, `daniyar@demo.com` | Team members with submissions; Daniyar also owns *Robotics lab* |
+| `madina@demo.com` | In no team: use her to show inviting a member |
+
+`createsuperuser` and `seed_users` (user20@gmail.com … user29@gmail.com, password123) still work if you prefer your own accounts.
 
 ### Frontend (React)
 The web app runs separately on port 3000 and proxies `/api` and `/ws` to the backend on port 7777.
